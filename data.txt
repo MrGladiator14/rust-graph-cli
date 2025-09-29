@@ -1,0 +1,6 @@
+Alice,Bob
+Bob,Charlie
+Charlie,Alice
+David,Eve
+Eve,David
+Alice,David
